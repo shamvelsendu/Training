@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body id="">
+    <h1>hi babe</h1>
+    <p id="para-1">This the paragram</p>
+    <h2>My collage name is BK</h2>
+    <div id="div-1"></div>
+    <button id="click-me-btn">Click Me</button>
+    <script>
+        const para1 = document.getElementById("para-1");
+        const div1 = document.getElementById("div-1");
+        const button = document.getElementById("click-me-btn");
+
+        para1.style.backgroundColor = "red";
+        para1.textContent = "This is new para from 35.";
+
+        document.body.style.backgroundColor = "Gray";
+
+        const myName = "shamvel sendu";
+        const myCollage = "BK";
+
+        div1.innerHTML = "<h1>Good Morning " + myName + "</h1>";
+        div1.innerHTML += "<h2>Collage " + myCollage + "</h2>";
+
+        button.addEventListener("click", function() {
+            alert("Button was clicked!");
+        });
+        buttom .addEventListener("mouseover", function() {
+            button.style.backgroundColor = "yellow";
+        });
+      
+    </script>
+</body>
+</html>
